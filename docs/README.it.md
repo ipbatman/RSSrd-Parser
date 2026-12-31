@@ -26,9 +26,9 @@ L’estensione funziona in Google Chrome e Microsoft Edge basandosi su Manifest 
 
 ## Installazione
 
-**Versione attuale: 0.2.0.**
+**Versione attuale: 0.3.0.**
 
-1. Estrai l’archivio `RSSrd-Parser-Studio-v0.2.0.zip` in una cartella separata. L’archivio contiene soltanto l’estensione del browser, senza l’applicazione Android RSSrd.
+1. Estrai l’archivio `RSSrd-Parser-v0.3.0.zip` in una cartella separata. L’archivio contiene soltanto l’estensione del browser, senza l’applicazione Android RSSrd.
 2. Apri la pagina di gestione delle estensioni:
    - Chrome: `chrome://extensions`;
    - Edge: `edge://extensions`.

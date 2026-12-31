@@ -26,9 +26,9 @@ Rozszerzenie działa w Google Chrome i Microsoft Edge w oparciu o Manifest V3. N
 
 ## Instalacja
 
-**Aktualna wersja: 0.2.0.**
+**Aktualna wersja: 0.3.0.**
 
-1. Rozpakuj archiwum `RSSrd-Parser-Studio-v0.2.0.zip` do osobnego folderu. Archiwum zawiera tylko rozszerzenie przeglądarki, bez aplikacji RSSrd na Androida.
+1. Rozpakuj archiwum `RSSrd-Parser-v0.3.0.zip` do osobnego folderu. Archiwum zawiera tylko rozszerzenie przeglądarki, bez aplikacji RSSrd na Androida.
 2. Otwórz stronę zarządzania rozszerzeniami:
    - Chrome: `chrome://extensions`;
    - Edge: `edge://extensions`.

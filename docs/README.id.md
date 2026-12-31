@@ -26,9 +26,9 @@ Ekstensi ini berfungsi di Google Chrome dan Microsoft Edge berbasis Manifest V3.
 
 ## Instalasi
 
-**Versi saat ini: 0.2.0.**
+**Versi saat ini: 0.3.0.**
 
-1. Ekstrak arsip `RSSrd-Parser-Studio-v0.2.0.zip` ke folder terpisah. Arsip hanya berisi ekstensi browser, tanpa aplikasi Android RSSrd.
+1. Ekstrak arsip `RSSrd-Parser-v0.3.0.zip` ke folder terpisah. Arsip hanya berisi ekstensi browser, tanpa aplikasi Android RSSrd.
 2. Buka halaman pengelolaan ekstensi:
    - Chrome: `chrome://extensions`;
    - Edge: `edge://extensions`.

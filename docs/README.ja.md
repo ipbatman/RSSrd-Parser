@@ -26,9 +26,9 @@ Parser Studio は、HTML を手動で調べることなく、個々のリソー�
 
 ## インストール
 
-**現在のバージョン：0.2.0。**
+**現在のバージョン：0.3.0。**
 
-1. アーカイブ `RSSrd-Parser-Studio-v0.2.0.zip` を別のフォルダーに展開します。アーカイブにはブラウザー拡張機能のみが含まれ、Android 版 RSSrd アプリは含まれません。
+1. アーカイブ `RSSrd-Parser-v0.3.0.zip` を別のフォルダーに展開します。アーカイブにはブラウザー拡張機能のみが含まれ、Android 版 RSSrd アプリは含まれません。
 2. 拡張機能の管理ページを開きます：
    - Chrome: `chrome://extensions`;
    - Edge: `edge://extensions`.

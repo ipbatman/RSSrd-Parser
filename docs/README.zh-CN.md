@@ -26,9 +26,9 @@ Parser Studio 帮助用户配置各个资源的网页处理方式，无需手动
 
 ## 安装
 
-**当前版本：0.2.0。**
+**当前版本：0.3.0。**
 
-1. 将 `RSSrd-Parser-Studio-v0.2.0.zip` 压缩包解压到单独的文件夹中。压缩包仅包含浏览器扩展，不包含 RSSrd Android 应用程序。
+1. 将 `RSSrd-Parser-v0.3.0.zip` 压缩包解压到单独的文件夹中。压缩包仅包含浏览器扩展，不包含 RSSrd Android 应用程序。
 2. 打开扩展管理页面：
    - Chrome: `chrome://extensions`;
    - Edge: `edge://extensions`.

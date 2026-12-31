@@ -26,9 +26,9 @@ Parser Studio는 HTML을 수동으로 조사하지 않고 개별 리소스의 �
 
 ## 설치
 
-**현재 버전: 0.2.0.**
+**현재 버전: 0.3.0.**
 
-1. `RSSrd-Parser-Studio-v0.2.0.zip` 아카이브를 별도의 폴더에 압축 해제합니다. 아카이브에는 브라우저 확장 프로그램만 포함되며 RSSrd Android 앱은 포함되지 않습니다.
+1. `RSSrd-Parser-v0.3.0.zip` 아카이브를 별도의 폴더에 압축 해제합니다. 아카이브에는 브라우저 확장 프로그램만 포함되며 RSSrd Android 앱은 포함되지 않습니다.
 2. 확장 프로그램 관리 페이지를 엽니다:
    - Chrome: `chrome://extensions`;
    - Edge: `edge://extensions`.

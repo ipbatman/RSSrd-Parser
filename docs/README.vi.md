@@ -26,9 +26,9 @@ Tiện ích mở rộng hoạt động trên Google Chrome và Microsoft Edge d�
 
 ## Cài đặt
 
-**Phiên bản hiện tại: 0.2.0.**
+**Phiên bản hiện tại: 0.3.0.**
 
-1. Giải nén tệp `RSSrd-Parser-Studio-v0.2.0.zip` vào một thư mục riêng. Tệp nén chỉ chứa tiện ích mở rộng trình duyệt, không chứa ứng dụng Android RSSrd.
+1. Giải nén tệp `RSSrd-Parser-v0.3.0.zip` vào một thư mục riêng. Tệp nén chỉ chứa tiện ích mở rộng trình duyệt, không chứa ứng dụng Android RSSrd.
 2. Mở trang quản lý tiện ích mở rộng:
    - Chrome: `chrome://extensions`;
    - Edge: `edge://extensions`.

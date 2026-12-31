@@ -26,9 +26,9 @@ Parser Studio 協助設定個別資源的網頁處理方式，無需手動研究
 
 ## 安裝
 
-**目前版本：0.2.0。**
+**目前版本：0.3.0。**
 
-1. 將 `RSSrd-Parser-Studio-v0.2.0.zip` 壓縮檔解壓縮至獨立資料夾。壓縮檔僅包含瀏覽器擴充功能，不包含 RSSrd Android 應用程式。
+1. 將 `RSSrd-Parser-v0.3.0.zip` 壓縮檔解壓縮至獨立資料夾。壓縮檔僅包含瀏覽器擴充功能，不包含 RSSrd Android 應用程式。
 2. 開啟擴充功能管理頁面：
    - Chrome: `chrome://extensions`;
    - Edge: `edge://extensions`.

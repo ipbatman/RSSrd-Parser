@@ -26,9 +26,9 @@ Uzantı Manifest V3 temelinde Google Chrome ve Microsoft Edge'de çalışır. Ay
 
 ## Kurulum
 
-**Mevcut sürüm: 0.2.0.**
+**Mevcut sürüm: 0.3.0.**
 
-1. `RSSrd-Parser-Studio-v0.2.0.zip` arşivini ayrı bir klasöre çıkarın. Arşiv yalnızca tarayıcı uzantısını içerir; RSSrd Android uygulamasını içermez.
+1. `RSSrd-Parser-v0.3.0.zip` arşivini ayrı bir klasöre çıkarın. Arşiv yalnızca tarayıcı uzantısını içerir; RSSrd Android uygulamasını içermez.
 2. Uzantı yönetim sayfasını açın:
    - Chrome: `chrome://extensions`;
    - Edge: `edge://extensions`.

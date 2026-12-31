@@ -26,9 +26,9 @@ De extensie werkt in Google Chrome en Microsoft Edge op basis van Manifest V3. E
 
 ## Installatie
 
-**Huidige versie: 0.2.0.**
+**Huidige versie: 0.3.0.**
 
-1. Pak het archief `RSSrd-Parser-Studio-v0.2.0.zip` uit in een aparte map. Het archief bevat alleen de browserextensie, zonder de Android-applicatie RSSrd.
+1. Pak het archief `RSSrd-Parser-v0.3.0.zip` uit in een aparte map. Het archief bevat alleen de browserextensie, zonder de Android-applicatie RSSrd.
 2. Open de pagina voor extensiebeheer:
    - Chrome: `chrome://extensions`;
    - Edge: `edge://extensions`.
