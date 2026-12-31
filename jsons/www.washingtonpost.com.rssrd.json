@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "name": "www.washingtonpost.com",
+  "hosts": [
+    "www.washingtonpost.com"
+  ],
+  "rules": [
+    {
+      "path": "/*",
+      "body": [
+        "nav.wpds-c-exBexp",
+        "#default-topper"
+      ],
+      "exclude": [
+        "div[data-testid=\"article-actions-bar\"]",
+        "div[data-testid=\"the-7-live-kicker\"]",
+        "nav.wpds-c-exBexp"
+      ]
+    }
+  ]
+}

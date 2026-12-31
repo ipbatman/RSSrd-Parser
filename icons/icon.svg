@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="128" height="128" viewBox="0 0 128 128">
+  <title>RSSrd Parser Studio</title>
+  <rect x="1" y="1" width="126" height="126" rx="21" fill="#034548"/>
+  <g fill="none" stroke="#49f295" stroke-width="9" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M23 40V23H40 M88 23H105V40 M105 88V105H88 M40 105H23V88"/>
+  </g>
+  <rect x="34" y="34" width="60" height="60" rx="10" fill="#ffffff"/>
+  <g stroke="#034548" stroke-width="7" stroke-linecap="round">
+    <path d="M45 50H83 M45 64H83 M45 78H78"/>
+  </g>
+</svg>

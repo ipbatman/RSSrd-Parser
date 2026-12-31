@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "name": "smart-lab.ru",
+  "hosts": [
+    "smart-lab.ru"
+  ],
+  "rules": [
+    {
+      "path": "/*",
+      "body": [
+        "div.topic > div.content"
+      ],
+      "exclude": [
+        "div.lock-card",
+        "div.login-popup"
+      ]
+    }
+  ]
+}
